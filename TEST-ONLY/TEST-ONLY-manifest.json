@@ -1,0 +1,84 @@
+{
+ "MidiFlux-TEST-ONLY-soundfonts-v1.zip": {
+  "size": 44060757,
+  "sha256": "4cef2183760d5b5445e01eddd57662024f498ac785c11573c0f46b18d8a96a52",
+  "files": [
+   {
+    "name": "TEST-ONLY-soundfont-1-sine.sf2",
+    "size": 14774896,
+    "sha256": "7bf4b2846d8a704f024c67dca2eafcc33c7c9e93a8cb92e1c5372edf4f802dbd"
+   },
+   {
+    "name": "TEST-ONLY-soundfont-2-square.sf2",
+    "size": 14774898,
+    "sha256": "572c2a4dec199fadc80863d718794563ba78f5ee1511555189539b4b7c14b2d8"
+   },
+   {
+    "name": "TEST-ONLY-soundfont-3-saw.sf2",
+    "size": 14774894,
+    "sha256": "a3a267f4d9f7961490f5ef80c0e67f3cbb96232749235eb42d1623933c7cfc28"
+   }
+  ]
+ },
+ "MidiFlux-TEST-ONLY-videos-v1.zip": {
+  "size": 38794632,
+  "sha256": "2c012c85ca96bf402cd45bc65bb92eed3ec06129836992f99d98b86627ff41ce",
+  "files": [
+   {
+    "name": "TEST-ONLY-video-01.mp4",
+    "size": 3455212,
+    "sha256": "4d8063f54181cd449e1eceded68cec5d250508952976683a77507a6707d5c6af"
+   },
+   {
+    "name": "TEST-ONLY-video-02.mp4",
+    "size": 3623480,
+    "sha256": "77e5ec6ec359d438be4795618cb583b06362190c77b83e6b49458ff23dcc74d3"
+   },
+   {
+    "name": "TEST-ONLY-video-03.mp4",
+    "size": 3671522,
+    "sha256": "9233dcfdda79ec5556102f228447c3df5dc6f7cb0c06d918b176760915a9e497"
+   },
+   {
+    "name": "TEST-ONLY-video-04.mp4",
+    "size": 3398715,
+    "sha256": "b602255df8f13f81f98dd8a83d631e804e35689437527674ca40f181253dc4ec"
+   },
+   {
+    "name": "TEST-ONLY-video-05.mp4",
+    "size": 3453319,
+    "sha256": "a32713ce303fee01a383dc9f3957bafd3611f2d275f7e3c6e220ccae28bdf0d3"
+   },
+   {
+    "name": "TEST-ONLY-video-06.mp4",
+    "size": 3619906,
+    "sha256": "43b8f1181651af446e9e4ce5a9ab3112ca3f66e6c6f4bbc97af232d5caab1e54"
+   },
+   {
+    "name": "TEST-ONLY-video-07.mp4",
+    "size": 3491871,
+    "sha256": "9d8b4e37c2964beac6292717bb66d36fa315b1943d610f7d0883a054e019ac89"
+   },
+   {
+    "name": "TEST-ONLY-video-08.mp4",
+    "size": 3350967,
+    "sha256": "e79335f68c418f50dc648ec9ae0618fbb722e11ab47fd1daf54ae282d3785083"
+   },
+   {
+    "name": "TEST-ONLY-video-09.mp4",
+    "size": 3578221,
+    "sha256": "8c392974523b3c8e7d462283dedb2414e2988cf9fa1a69e5217f7f1a9d55fee2"
+   },
+   {
+    "name": "TEST-ONLY-video-10.mp4",
+    "size": 3540664,
+    "sha256": "e19ed245e9ad94a0cba1999431557f7d8c0cc30b86ae3410f874dd3cc488a30a"
+   },
+   {
+    "name": "TEST-ONLY-video-11.mp4",
+    "size": 3629689,
+    "sha256": "169c7cee70077729019fe5c2bd8acf08ec7b560cd7dc765c247aa4ba9010350f"
+   }
+  ]
+ }
+}
